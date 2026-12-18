@@ -19,3 +19,51 @@ Pada awalnya, pembelajaran pemrograman lebih berfokus pada keluaran (output) ber
 Dengan demikian, pembelajaran tidak hanya terbatas pada penulisan kode dan keluaran teks di terminal, tetapi juga mencakup pembuatan antarmuka aplikasi yang lebih interaktif dan menarik.
 
 **Harapan:** Project ini dapat menjadi langkah awal untuk terus mengembangkan kemampuan pemrograman, mengeksplorasi konsep-konsep baru, dan meningkatkan minat dalam dunia pengembangan perangkat lunak.
+
+### Instalasi dan Menjalankan Aplikasi
+
+1. Persyaratan
+
+Pastikan komputer sudah memiliki:
+
+Python 3.12 atau versi kompatibel.
+
+Git (opsional, jika ingin melakukan clone repository).
+
+2. Clone Repository
+
+Unduh project dari GitHub menggunakan perintah:
+
+git clone https://github.com/dedeksaputra/aplikasi_kasir.git
+
+Masuk ke folder project:
+
+cd aplikasi_kasir
+
+3. Membuat Virtual Environment
+
+Buat lingkungan virtual Python:
+
+python -m venv .venv
+
+Aktifkan virtual environment.
+
+Windows:
+
+.venv\Scripts\activate
+
+Linux / macOS:
+
+source .venv/bin/activate
+
+4. Instalasi Dependency
+
+Instal seluruh library yang dibutuhkan secara otomatis melalui requirements.txt:
+
+python -m pip install -r requirements.txt
+
+5. Menjalankan Aplikasi
+
+Setelah instalasi selesai, jalankan aplikasi dengan perintah:
+
+python main.py
