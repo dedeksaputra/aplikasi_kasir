@@ -8,7 +8,7 @@ Aplikasi Kasir Sederhana ini merupakan project pembelajaran pemrograman Python y
 
 1. Aplikasi ini dibuat menggunakan bahasa pemrograman Python dengan library CustomTkinter untuk menghasilkan tampilan GUI (Graphical User Interface).
 
-2. Pengembangan aplikasi ini didasarkan pada materi pembelajaran **Pengenalan Pemrograman 1**, khususnya materi pertemuan 1 sampai dengan pertemuan 8.
+2. Pengembangan aplikasi ini didasarkan pada materi pembelajaran **Pengenalan Pemrograman 1**, khususnya materi pertemuan 1 sampai dengan pertemuan 10.
 
 3. Dalam proses pengembangannya, terdapat beberapa penambahan kode dan konsep pemrograman yang belum dipelajari di dalam materi perkuliahan. Penambahan tersebut bertujuan untuk memperluas pemahaman, meningkatkan kreativitas, serta menumbuhkan semangat dan ketertarikan dalam mempelajari pemrograman.
 
